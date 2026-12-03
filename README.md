@@ -6,7 +6,7 @@
 
 <p align="left">
   <a href="https://vikram-1318.github.io/vikram-portfolio.github.io/"><img src="./assets/pill-portfolio.svg" alt="Portfolio" /></a>
-  <a href="https://vikram-1318.github.io/vikram-portfolio.github.io/VIKRAM-Resume.docx"><img src="./assets/pill-resume.svg" alt="Résumé" /></a>
+  <a href="https://github.com/VIKRAM-1318/vikram-1318/blob/main/VIKRAM-Resume.pdf"><img src="./assets/pill-resume.svg" alt="Résumé PDF" /></a>
   <a href="https://www.linkedin.com/in/vikram1318"><img src="./assets/pill-linkedin.svg" alt="LinkedIn" /></a>
   <a href="mailto:rv367629@gmail.com"><img src="./assets/pill-email.svg" alt="Email" /></a>
   <a href="https://github.com/VIKRAM-1318?tab=repositories"><img src="./assets/pill-repos.svg" alt="45 Public Repos" /></a>
