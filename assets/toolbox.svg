@@ -1,56 +1,232 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="100%" role="img" aria-label="Vikram R Technical Toolbox">
-  <rect x="2" y="2" width="916" height="346" rx="16" fill="#0F121D" stroke="#B4C0FF" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 436" width="100%" role="img" aria-label="Vikram R Technical Toolbox">
+  <defs>
+    <pattern id="tgrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E2438" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+
+  <!-- Neo-brutalist Lavender Offset Shadow -->
+  <rect x="8" y="8" width="908" height="424" rx="16" fill="#B4C0FF"/>
+  <!-- Outer Card -->
+  <rect x="2" y="2" width="908" height="424" rx="16" fill="#0F121D" stroke="#B4C0FF" stroke-width="2.2"/>
+  <rect x="3" y="3" width="906" height="422" rx="15" fill="url(#tgrid)" opacity="0.85"/>
 
   <text x="38" y="42" fill="#8B949E" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="2">TOOLBOX</text>
-  <text x="38" y="76" fill="#F0F6FC" font-family="'Segoe UI',sans-serif" font-size="24" font-weight="700">What I build with</text>
+  <text x="38" y="76" fill="#F0F6FC" font-family="'Segoe UI',sans-serif" font-size="25" font-weight="700">What I build with</text>
 
   <!-- Row 1: LANGUAGES -->
-  <text x="38" y="120" fill="#6B7280" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="1.5">LANGUAGES</text>
-  <g transform="translate(210, 96)" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="600">
-    <rect x="0" y="0" width="98" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="16" cy="17" r="4.5" fill="#3776AB"/><text x="28" y="22" fill="#E5E7EB">Python</text>
-    <rect x="110" y="0" width="116" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="126" cy="17" r="4.5" fill="#A8B9CC"/><text x="138" y="22" fill="#E5E7EB">C / C++</text>
-    <rect x="238" y="0" width="118" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="254" cy="17" r="4.5" fill="#F7DF1E"/><text x="266" y="22" fill="#E5E7EB">JavaScript</text>
-    <rect x="368" y="0" width="84" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="384" cy="17" r="4.5" fill="#38BDF8"/><text x="396" y="22" fill="#E5E7EB">SQL</text>
-    <rect x="464" y="0" width="84" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="480" cy="17" r="4.5" fill="#777BB4"/><text x="492" y="22" fill="#E5E7EB">PHP</text>
+  <text x="38" y="124" fill="#6B7280" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="1.5">LANGUAGES</text>
+  <g transform="translate(210, 100)" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="600">
+    <!-- Python -->
+    <rect x="2" y="3" width="106" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="0" y="0" width="106" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <path d="M18 9h7c2 0 3 1 3 3v4c0 2-1 3-3 3h-6v3h8v3h-10c-2 0-3-1-3-3v-4c0-2 1-3 3-3h6v-3h-5v-3z" fill="#3776AB"/>
+    <circle cx="17" cy="11.5" r="1.1" fill="#FFD43B"/>
+    <text x="36" y="22" fill="#E5E7EB">Python</text>
+
+    <!-- C / C++ -->
+    <rect x="122" y="3" width="118" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="120" y="0" width="118" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <polygon points="140,8 148,12.5 148,21.5 140,26 132,21.5 132,12.5" fill="#00599C"/>
+    <text x="135.5" y="20.5" fill="#FFFFFF" font-size="9" font-weight="800">C</text>
+    <text x="156" y="22" fill="#E5E7EB">C / C++</text>
+
+    <!-- JavaScript -->
+    <rect x="254" y="3" width="124" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="252" y="0" width="124" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <rect x="264" y="9" width="16" height="16" rx="2.5" fill="#F7DF1E"/>
+    <text x="267" y="21" fill="#0F121D" font-size="9.5" font-weight="800">JS</text>
+    <text x="288" y="22" fill="#E5E7EB">JavaScript</text>
+
+    <!-- SQL -->
+    <rect x="392" y="3" width="88" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="390" y="0" width="88" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <ellipse cx="409" cy="12" rx="7" ry="3" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+    <path d="M402 12v10c0 1.7 3.1 3 7 3s7-1.3 7-3V12" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="424" y="22" fill="#E5E7EB">SQL</text>
+
+    <!-- PHP -->
+    <rect x="494" y="3" width="88" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="492" y="0" width="88" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <ellipse cx="511" cy="17" rx="9" ry="6" fill="#777BB4"/>
+    <text x="504.5" y="20" fill="#FFFFFF" font-size="7.5" font-weight="800">php</text>
+    <text x="526" y="22" fill="#E5E7EB">PHP</text>
   </g>
 
   <!-- Row 2: FRAMEWORKS & UI -->
-  <text x="38" y="168" fill="#6B7280" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="1.5">FRAMEWORKS</text>
-  <g transform="translate(210, 144)" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="600">
-    <rect x="0" y="0" width="96" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="16" cy="17" r="4.5" fill="#41CD52"/><text x="28" y="22" fill="#E5E7EB">PySide6</text>
-    <rect x="108" y="0" width="88" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="124" cy="17" r="4.5" fill="#61DAFB"/><text x="136" y="22" fill="#E5E7EB">React</text>
-    <rect x="208" y="0" width="102" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="224" cy="17" r="4.5" fill="#339933"/><text x="236" y="22" fill="#E5E7EB">Node.js</text>
-    <rect x="322" y="0" width="104" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="338" cy="17" r="4.5" fill="#EE4C2C"/><text x="350" y="22" fill="#E5E7EB">PyTorch</text>
-    <rect x="438" y="0" width="102" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="454" cy="17" r="4.5" fill="#5C3EE8"/><text x="466" y="22" fill="#E5E7EB">OpenCV</text>
-    <rect x="552" y="0" width="96" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="568" cy="17" r="4.5" fill="#F97316"/><text x="580" y="22" fill="#E5E7EB">Gradio</text>
+  <text x="38" y="176" fill="#6B7280" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="1.5">FRAMEWORKS</text>
+  <g transform="translate(210, 152)" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="600">
+    <!-- PySide6 -->
+    <rect x="2" y="3" width="106" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="0" y="0" width="106" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <polygon points="14,10 26,10 28,22 12,22" fill="#41CD52"/>
+    <text x="15.5" y="19" fill="#0F121D" font-size="8.5" font-weight="800">Qt</text>
+    <text x="36" y="22" fill="#E5E7EB">PySide6</text>
+
+    <!-- React -->
+    <rect x="122" y="3" width="96" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="120" y="0" width="96" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <circle cx="139" cy="17" r="2.2" fill="#61DAFB"/>
+    <ellipse cx="139" cy="17" rx="8" ry="3.2" fill="none" stroke="#61DAFB" stroke-width="1.1"/>
+    <ellipse cx="139" cy="17" rx="8" ry="3.2" transform="rotate(60 139 17)" fill="none" stroke="#61DAFB" stroke-width="1.1"/>
+    <ellipse cx="139" cy="17" rx="8" ry="3.2" transform="rotate(-60 139 17)" fill="none" stroke="#61DAFB" stroke-width="1.1"/>
+    <text x="154" y="22" fill="#E5E7EB">React</text>
+
+    <!-- Node.js -->
+    <rect x="234" y="3" width="108" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="232" y="0" width="108" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <polygon points="251,9 259,13.5 259,21.5 251,26 243,21.5 243,13.5" fill="#339933"/>
+    <text x="266" y="22" fill="#E5E7EB">Node.js</text>
+
+    <!-- PyTorch -->
+    <rect x="358" y="3" width="110" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="356" y="0" width="110" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <path d="M375 9c3 3 5 6 5 9a6 6 0 1 1-12 0c0-2 1-4 2-5l2 2c-.7.8-1 1.8-1 3a3.5 3.5 0 1 0 7 0c0-2-1.2-4-3-6V9z" fill="#EE4C2C"/>
+    <text x="390" y="22" fill="#E5E7EB">PyTorch</text>
+
+    <!-- OpenCV -->
+    <rect x="484" y="3" width="108" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="482" y="0" width="108" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <circle cx="499" cy="13" r="3" fill="none" stroke="#EF4444" stroke-width="2"/>
+    <circle cx="495.5" cy="20" r="3" fill="none" stroke="#10B981" stroke-width="2"/>
+    <circle cx="502.5" cy="20" r="3" fill="none" stroke="#3B82F6" stroke-width="2"/>
+    <text x="514" y="22" fill="#E5E7EB">OpenCV</text>
+
+    <!-- Gradio -->
+    <rect x="608" y="3" width="98" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="606" y="0" width="98" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <polygon points="620,17 626,11 632,17 626,23" fill="none" stroke="#F97316" stroke-width="2"/>
+    <text x="640" y="22" fill="#E5E7EB">Gradio</text>
   </g>
 
   <!-- Row 3: EMBEDDED & WINDOWS -->
-  <text x="38" y="216" fill="#6B7280" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="1.5">SYSTEMS &amp; IOT</text>
-  <g transform="translate(210, 192)" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="600">
-    <rect x="0" y="0" width="92" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="16" cy="17" r="4.5" fill="#E7352C"/><text x="28" y="22" fill="#E5E7EB">ESP32</text>
-    <rect x="104" y="0" width="106" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="120" cy="17" r="4.5" fill="#00979D"/><text x="132" y="22" fill="#E5E7EB">Arduino</text>
-    <rect x="222" y="0" width="114" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="238" cy="17" r="4.5" fill="#0284C7"/><text x="250" y="22" fill="#E5E7EB">Win32 API</text>
-    <rect x="348" y="0" width="124" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="364" cy="17" r="4.5" fill="#0082FC"/><text x="376" y="22" fill="#E5E7EB">WinRT SMTC</text>
-    <rect x="484" y="0" width="118" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="500" cy="17" r="4.5" fill="#660066"/><text x="512" y="22" fill="#E5E7EB">MQTT / LoRa</text>
+  <text x="38" y="228" fill="#6B7280" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="1.5">SYSTEMS &amp; IOT</text>
+  <g transform="translate(210, 204)" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="600">
+    <!-- ESP32 -->
+    <rect x="2" y="3" width="98" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="0" y="0" width="98" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <rect x="12" y="10" width="14" height="14" rx="2" fill="none" stroke="#E7352C" stroke-width="1.6"/>
+    <rect x="16" y="14" width="6" height="6" fill="#E7352C"/>
+    <text x="34" y="22" fill="#E5E7EB">ESP32</text>
+
+    <!-- Arduino -->
+    <rect x="114" y="3" width="112" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="112" y="0" width="112" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <circle cx="129" cy="17" r="4" fill="none" stroke="#00979D" stroke-width="1.8"/>
+    <circle cx="137" cy="17" r="4" fill="none" stroke="#00979D" stroke-width="1.8"/>
+    <text x="148" y="22" fill="#E5E7EB">Arduino</text>
+
+    <!-- Win32 API -->
+    <rect x="242" y="3" width="122" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="240" y="0" width="122" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <rect x="252" y="10" width="6" height="6" fill="#38BDF8"/>
+    <rect x="260" y="10" width="6" height="6" fill="#38BDF8"/>
+    <rect x="252" y="18" width="6" height="6" fill="#38BDF8"/>
+    <rect x="260" y="18" width="6" height="6" fill="#38BDF8"/>
+    <text x="274" y="22" fill="#E5E7EB">Win32 API</text>
+
+    <!-- WinRT SMTC -->
+    <rect x="380" y="3" width="134" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="378" y="0" width="134" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <path d="M396 9v16l5-4-5-4 5-4-5-4z" fill="none" stroke="#0082FC" stroke-width="1.6"/>
+    <text x="410" y="22" fill="#E5E7EB">WinRT SMTC</text>
+
+    <!-- MQTT / LoRa -->
+    <rect x="530" y="3" width="124" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="528" y="0" width="124" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <circle cx="545" cy="17" r="2.2" fill="#C084FC"/>
+    <path d="M542 13a6 6 0 0 1 6 0M540 10a10 10 0 0 1 10 0" fill="none" stroke="#C084FC" stroke-width="1.3"/>
+    <text x="556" y="22" fill="#E5E7EB">MQTT / LoRa</text>
   </g>
 
-  <!-- Row 4: DATABASES & DATA -->
-  <text x="38" y="264" fill="#6B7280" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="1.5">DATA &amp; INFRA</text>
-  <g transform="translate(210, 240)" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="600">
-    <rect x="0" y="0" width="108" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="16" cy="17" r="4.5" fill="#F2C811"/><text x="28" y="22" fill="#E5E7EB">Power BI</text>
-    <rect x="120" y="0" width="96" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="136" cy="17" r="4.5" fill="#4479A1"/><text x="148" y="22" fill="#E5E7EB">MySQL</text>
-    <rect x="228" y="0" width="114" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="244" cy="17" r="4.5" fill="#47A248"/><text x="256" y="22" fill="#E5E7EB">MongoDB</text>
-    <rect x="354" y="0" width="98" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="370" cy="17" r="4.5" fill="#2496ED"/><text x="382" y="22" fill="#E5E7EB">Docker</text>
-    <rect x="464" y="0" width="76" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="480" cy="17" r="4.5" fill="#F05032"/><text x="492" y="22" fill="#E5E7EB">Git</text>
+  <!-- Row 4: DATA & INFRA -->
+  <text x="38" y="280" fill="#6B7280" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="1.5">DATA &amp; INFRA</text>
+  <g transform="translate(210, 256)" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="600">
+    <!-- Power BI -->
+    <rect x="2" y="3" width="114" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="0" y="0" width="114" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <rect x="13" y="18" width="3" height="6" rx="1" fill="#F2C811"/>
+    <rect x="18" y="14" width="3" height="10" rx="1" fill="#F2C811"/>
+    <rect x="23" y="10" width="3" height="14" rx="1" fill="#F2C811"/>
+    <text x="34" y="22" fill="#E5E7EB">Power BI</text>
+
+    <!-- MySQL -->
+    <rect x="130" y="3" width="104" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="128" y="0" width="104" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <path d="M142 22c3-5 7-8 12-8 2 0 4 1 5 3-3 0-5 2-6 5" fill="none" stroke="#00758F" stroke-width="1.8"/>
+    <text x="165" y="22" fill="#E5E7EB">MySQL</text>
+
+    <!-- MongoDB -->
+    <rect x="250" y="3" width="122" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="248" y="0" width="122" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <path d="M266 9c3 4 4 8 0 15-4-7-3-11 0-15z" fill="#47A248"/>
+    <text x="278" y="22" fill="#E5E7EB">MongoDB</text>
+
+    <!-- Docker -->
+    <rect x="388" y="3" width="104" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="386" y="0" width="104" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <rect x="399" y="14" width="4" height="4" fill="#2496ED"/><rect x="404" y="14" width="4" height="4" fill="#2496ED"/><rect x="409" y="14" width="4" height="4" fill="#2496ED"/>
+    <rect x="404" y="9" width="4" height="4" fill="#2496ED"/>
+    <path d="M397 19h19c-1 4-5 6-10 6s-8-2-9-6z" fill="#2496ED"/>
+    <text x="422" y="22" fill="#E5E7EB">Docker</text>
+
+    <!-- Git -->
+    <rect x="508" y="3" width="84" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="506" y="0" width="84" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <polygon points="524,9 532,17 524,25 516,17" fill="#F05032"/>
+    <circle cx="524" cy="14" r="1.4" fill="#FFF"/><circle cx="524" cy="20" r="1.4" fill="#FFF"/>
+    <text x="540" y="22" fill="#E5E7EB">Git</text>
   </g>
 
-  <!-- Row 5: AI / AGENTS -->
-  <text x="38" y="312" fill="#6B7280" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="1.5">AI / AGENTS</text>
-  <g transform="translate(210, 288)" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="600">
-    <rect x="0" y="0" width="128" height="34" rx="7" fill="#141826" stroke="#4B5578"/><text x="16" y="22" fill="#E5E7EB">MCP Servers</text>
-    <rect x="140" y="0" width="112" height="34" rx="7" fill="#141826" stroke="#4B5578"/><text x="156" y="22" fill="#E5E7EB">llama.cpp</text>
-    <rect x="264" y="0" width="138" height="34" rx="7" fill="#141826" stroke="#4B5578"/><text x="280" y="22" fill="#E5E7EB">AI Agent Eval</text>
-    <rect x="414" y="0" width="152" height="34" rx="7" fill="#141826" stroke="#4B5578"/><text x="430" y="22" fill="#E5E7EB">Offline Inference</text>
+  <!-- Row 5: AI / ML -->
+  <text x="38" y="332" fill="#6B7280" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="1.5">AI / AGENTS</text>
+  <g transform="translate(210, 308)" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="600">
+    <rect x="2" y="3" width="118" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="0" y="0" width="118" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <text x="16" y="22" fill="#E5E7EB">MCP Servers</text>
+
+    <rect x="134" y="3" width="100" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="132" y="0" width="100" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <text x="148" y="22" fill="#E5E7EB">llama.cpp</text>
+
+    <rect x="248" y="3" width="124" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="246" y="0" width="124" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <text x="262" y="22" fill="#E5E7EB">AI Agent Eval</text>
+
+    <rect x="386" y="3" width="142" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="384" y="0" width="142" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <text x="400" y="22" fill="#E5E7EB">Offline Inference</text>
+  </g>
+
+  <!-- Row 6: TESTING -->
+  <text x="38" y="384" fill="#6B7280" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="1.5">TESTING</text>
+  <g transform="translate(210, 360)" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="600">
+    <rect x="2" y="3" width="102" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="0" y="0" width="102" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <circle cx="19" cy="17" r="6" fill="#0A9EDC"/>
+    <path d="M16 17l2 2 4-4" fill="none" stroke="#FFF" stroke-width="1.6"/>
+    <text x="34" y="22" fill="#E5E7EB">Pytest</text>
+
+    <rect x="118" y="3" width="118" height="34" rx="8" fill="#B4C0FF"/>
+    <rect x="116" y="0" width="118" height="34" rx="8" fill="#111524" stroke="#B4C0FF" stroke-width="1.4"/>
+    <polygon points="135,9 143,17 135,25 127,17" fill="#E3A042"/>
+    <text x="150" y="22" fill="#E5E7EB">PyInstaller</text>
+  </g>
+
+  <!-- Sleeping ASCII Cat with animated floating z z z in bottom-right -->
+  <g transform="translate(624, 342)" font-family="'Cascadia Code',monospace" font-size="11.5" fill="#7C85A6">
+    <text x="-8" y="22" font-size="10" fill="#6B7280">z
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/>
+    </text>
+    <text x="-20" y="14" font-size="11" fill="#8B949E">z
+      <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.4s" repeatCount="indefinite"/>
+    </text>
+    <text x="-30" y="6" font-size="12" fill="#B4C0FF">z
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.4s" repeatCount="indefinite"/>
+    </text>
+    <text x="12" y="14">|\      _,,,---,,_</text>
+    <text x="4" y="28">/,`.-&#39;`&#39;    -.  ;-;;,_</text>
+    <text x="3" y="42">|,4-  ) )-,_. ,\ (  `&#39;-&#39;</text>
+    <text x="2" y="56">&#39;---&#39;&#39;(_/--&#39;  `-&#39;\_)</text>
   </g>
 </svg>

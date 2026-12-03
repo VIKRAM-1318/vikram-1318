@@ -1,26 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" width="100%" role="img" aria-label="Education and More Shipped Work">
-  <rect x="2" y="2" width="916" height="216" rx="16" fill="#0F121D" stroke="#B4C0FF" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 226" width="100%" role="img" aria-label="Education and More Shipped Work">
+  <defs>
+    <pattern id="agrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E2438" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="8" y="8" width="908" height="214" rx="16" fill="#B4C0FF"/>
+  <rect x="2" y="2" width="908" height="214" rx="16" fill="#0F121D" stroke="#B4C0FF" stroke-width="2.2"/>
+  <rect x="3" y="3" width="906" height="212" rx="15" fill="url(#agrid)" opacity="0.85"/>
 
-  <!-- Left Column: Education & Background -->
   <text x="38" y="40" fill="#8B949E" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="2">BACKGROUND &amp; EDUCATION</text>
   <text x="38" y="72" fill="#F0F6FC" font-family="'Segoe UI',sans-serif" font-size="20" font-weight="700">B.Tech — Electronics &amp; Communication</text>
   <text x="38" y="96" fill="#B4C0FF" font-family="'Segoe UI',sans-serif" font-size="13.5">Sri Venkatesa Perumal College of Engineering · 2022 – 2026</text>
   <text x="38" y="124" fill="#9CA3AF" font-family="'Segoe UI',sans-serif" font-size="13.5">Bridging hardware &amp; software — from ESP32 firmware and</text>
   <text x="38" y="144" fill="#9CA3AF" font-family="'Segoe UI',sans-serif" font-size="13.5">Win32 Bluetooth stacks to AI agent safety &amp; analytics.</text>
 
-  <!-- Live Status Pill -->
   <rect x="38" y="164" width="248" height="30" rx="15" fill="#141826" stroke="#E3A042" stroke-width="1.2"/>
   <circle cx="56" cy="179" r="4.5" fill="#34D399">
     <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
   </circle>
   <text x="68" y="183.5" fill="#E5E7EB" font-family="'Cascadia Code',monospace" font-size="11.5">Available · Remote / On-site</text>
 
-  <!-- Vertical Divider -->
   <line x1="478" y1="28" x2="478" y2="192" stroke="#252C44" stroke-width="1.2"/>
 
-  <!-- Right Column: More Shipped Work -->
   <text x="506" y="40" fill="#8B949E" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="2">ALSO SHIPPED</text>
-
   <g font-family="'Cascadia Code',monospace" font-size="12">
     <text x="506" y="72" fill="#E3A042">&#8226;</text>
     <text x="522" y="72" fill="#F0F6FC" font-weight="700">blood-donation-app</text>
