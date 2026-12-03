@@ -22,7 +22,7 @@
 
 ### Four things worth opening
 
-<a href="https://github.com/VIKRAM-1318/HeadMouse"><img src="./assets/work-01.svg" alt="01 HeadMouse" width="100%" /></a>
+<a href="https://github.com/VIKRAM-1318/Headmouse"><img src="./assets/work-01.svg" alt="01 HeadMouse" width="100%" /></a>
 <a href="https://github.com/VIKRAM-1318/mcp-server-security-scanner-v2"><img src="./assets/work-02.svg" alt="02 MCP Sentinel 2.0" width="100%" /></a>
 <a href="https://github.com/VIKRAM-1318/zerodrift-long-horizon-agent-execution-controller"><img src="./assets/work-03.svg" alt="03 ZeroDrift" width="100%" /></a>
 <a href="https://github.com/VIKRAM-1318/Data-Analyst-Portfolio"><img src="./assets/work-04.svg" alt="04 Analytics Suite" width="100%" /></a>
@@ -33,4 +33,12 @@
 
 <br />
 
+<img src="./assets/about-focus.svg" alt="Education and Also Shipped" width="100%" />
+
+<br />
+
 <a href="mailto:rv367629@gmail.com"><img src="./assets/contact.svg" alt="Contact Vikram R" width="100%" /></a>
+
+<div align="center">
+  <sub>Quick links: <a href="https://github.com/VIKRAM-1318/blood-donation-app">LifeLink</a> · <a href="https://github.com/VIKRAM-1318/Vikram-Music">Vikram-Music</a> · <a href="https://github.com/VIKRAM-1318/imageshrink-pro">ImageShrink Pro</a> · <a href="https://github.com/VIKRAM-1318/project-lung-cancer">Lung Cancer ViT</a> · <a href="https://github.com/VIKRAM-1318/sql-query-smell-detector">SQL Smell Detector</a> · <a href="https://github.com/VIKRAM-1318/power-bi-model-performance-tuner">Power BI Tuner</a></sub>
+</div>
