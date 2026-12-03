@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 198 42" width="198" height="42" role="img" aria-label="45 Public Repos">
+  <rect x="2" y="2" width="194" height="38" rx="19" fill="#0F121D" stroke="#B4C0FF" stroke-width="1.8"/>
+  <circle cx="24" cy="21" r="5" fill="#E3A042">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="38" y="26" fill="#E5E7EB" font-family="'Segoe UI',sans-serif" font-size="14" font-weight="600">45 public repos</text>
+</svg>

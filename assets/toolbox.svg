@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="100%" role="img" aria-label="Vikram R Technical Toolbox">
+  <rect x="2" y="2" width="916" height="346" rx="16" fill="#0F121D" stroke="#B4C0FF" stroke-width="2"/>
+
+  <text x="38" y="42" fill="#8B949E" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="2">TOOLBOX</text>
+  <text x="38" y="76" fill="#F0F6FC" font-family="'Segoe UI',sans-serif" font-size="24" font-weight="700">What I build with</text>
+
+  <!-- Row 1: LANGUAGES -->
+  <text x="38" y="120" fill="#6B7280" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="1.5">LANGUAGES</text>
+  <g transform="translate(210, 96)" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="600">
+    <rect x="0" y="0" width="98" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="16" cy="17" r="4.5" fill="#3776AB"/><text x="28" y="22" fill="#E5E7EB">Python</text>
+    <rect x="110" y="0" width="116" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="126" cy="17" r="4.5" fill="#A8B9CC"/><text x="138" y="22" fill="#E5E7EB">C / C++</text>
+    <rect x="238" y="0" width="118" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="254" cy="17" r="4.5" fill="#F7DF1E"/><text x="266" y="22" fill="#E5E7EB">JavaScript</text>
+    <rect x="368" y="0" width="84" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="384" cy="17" r="4.5" fill="#38BDF8"/><text x="396" y="22" fill="#E5E7EB">SQL</text>
+    <rect x="464" y="0" width="84" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="480" cy="17" r="4.5" fill="#777BB4"/><text x="492" y="22" fill="#E5E7EB">PHP</text>
+  </g>
+
+  <!-- Row 2: FRAMEWORKS & UI -->
+  <text x="38" y="168" fill="#6B7280" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="1.5">FRAMEWORKS</text>
+  <g transform="translate(210, 144)" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="600">
+    <rect x="0" y="0" width="96" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="16" cy="17" r="4.5" fill="#41CD52"/><text x="28" y="22" fill="#E5E7EB">PySide6</text>
+    <rect x="108" y="0" width="88" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="124" cy="17" r="4.5" fill="#61DAFB"/><text x="136" y="22" fill="#E5E7EB">React</text>
+    <rect x="208" y="0" width="102" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="224" cy="17" r="4.5" fill="#339933"/><text x="236" y="22" fill="#E5E7EB">Node.js</text>
+    <rect x="322" y="0" width="104" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="338" cy="17" r="4.5" fill="#EE4C2C"/><text x="350" y="22" fill="#E5E7EB">PyTorch</text>
+    <rect x="438" y="0" width="102" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="454" cy="17" r="4.5" fill="#5C3EE8"/><text x="466" y="22" fill="#E5E7EB">OpenCV</text>
+    <rect x="552" y="0" width="96" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="568" cy="17" r="4.5" fill="#F97316"/><text x="580" y="22" fill="#E5E7EB">Gradio</text>
+  </g>
+
+  <!-- Row 3: EMBEDDED & WINDOWS -->
+  <text x="38" y="216" fill="#6B7280" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="1.5">SYSTEMS &amp; IOT</text>
+  <g transform="translate(210, 192)" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="600">
+    <rect x="0" y="0" width="92" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="16" cy="17" r="4.5" fill="#E7352C"/><text x="28" y="22" fill="#E5E7EB">ESP32</text>
+    <rect x="104" y="0" width="106" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="120" cy="17" r="4.5" fill="#00979D"/><text x="132" y="22" fill="#E5E7EB">Arduino</text>
+    <rect x="222" y="0" width="114" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="238" cy="17" r="4.5" fill="#0284C7"/><text x="250" y="22" fill="#E5E7EB">Win32 API</text>
+    <rect x="348" y="0" width="124" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="364" cy="17" r="4.5" fill="#0082FC"/><text x="376" y="22" fill="#E5E7EB">WinRT SMTC</text>
+    <rect x="484" y="0" width="118" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="500" cy="17" r="4.5" fill="#660066"/><text x="512" y="22" fill="#E5E7EB">MQTT / LoRa</text>
+  </g>
+
+  <!-- Row 4: DATABASES & DATA -->
+  <text x="38" y="264" fill="#6B7280" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="1.5">DATA &amp; INFRA</text>
+  <g transform="translate(210, 240)" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="600">
+    <rect x="0" y="0" width="108" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="16" cy="17" r="4.5" fill="#F2C811"/><text x="28" y="22" fill="#E5E7EB">Power BI</text>
+    <rect x="120" y="0" width="96" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="136" cy="17" r="4.5" fill="#4479A1"/><text x="148" y="22" fill="#E5E7EB">MySQL</text>
+    <rect x="228" y="0" width="114" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="244" cy="17" r="4.5" fill="#47A248"/><text x="256" y="22" fill="#E5E7EB">MongoDB</text>
+    <rect x="354" y="0" width="98" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="370" cy="17" r="4.5" fill="#2496ED"/><text x="382" y="22" fill="#E5E7EB">Docker</text>
+    <rect x="464" y="0" width="76" height="34" rx="7" fill="#141826" stroke="#4B5578"/><circle cx="480" cy="17" r="4.5" fill="#F05032"/><text x="492" y="22" fill="#E5E7EB">Git</text>
+  </g>
+
+  <!-- Row 5: AI / AGENTS -->
+  <text x="38" y="312" fill="#6B7280" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="1.5">AI / AGENTS</text>
+  <g transform="translate(210, 288)" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="600">
+    <rect x="0" y="0" width="128" height="34" rx="7" fill="#141826" stroke="#4B5578"/><text x="16" y="22" fill="#E5E7EB">MCP Servers</text>
+    <rect x="140" y="0" width="112" height="34" rx="7" fill="#141826" stroke="#4B5578"/><text x="156" y="22" fill="#E5E7EB">llama.cpp</text>
+    <rect x="264" y="0" width="138" height="34" rx="7" fill="#141826" stroke="#4B5578"/><text x="280" y="22" fill="#E5E7EB">AI Agent Eval</text>
+    <rect x="414" y="0" width="152" height="34" rx="7" fill="#141826" stroke="#4B5578"/><text x="430" y="22" fill="#E5E7EB">Offline Inference</text>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 112" width="100%" role="img" aria-label="04 Data Analytics Suite">
+  <rect width="920" height="112" fill="#0D1117"/>
+  <text x="14" y="68" fill="none" stroke="#6B7280" stroke-width="1.3" font-family="'Segoe UI',Arial,sans-serif" font-size="42" font-weight="700">04</text>
+
+  <text x="98" y="38" fill="#F0F6FC" font-family="'Segoe UI',sans-serif" font-size="22" font-weight="700">Analytics Suite</text>
+  <rect x="272" y="19" width="212" height="22" rx="11" fill="#E3A042"/>
+  <text x="284" y="34" fill="#0D1117" font-family="'Cascadia Code',monospace" font-size="10.5" font-weight="700">6 END-TO-END PIPELINES</text>
+
+  <text x="98" y="62" fill="#9CA3AF" font-family="'Segoe UI',sans-serif" font-size="14">RFM segmentation, Olist SLA &amp; revenue modeling across 805K+ records</text>
+  <text x="98" y="84" fill="#6B7280" font-family="'Cascadia Code',monospace" font-size="11" letter-spacing="0.8">PYTHON · SQL · POWER BI · DAX · ETL</text>
+
+  <g transform="translate(596, 20)" font-family="'Cascadia Code',monospace" font-size="11.5">
+    <text x="0" y="14" fill="#9CA3AF">$ etl --rows 805000</text>
+    <text x="0" y="34" fill="#8B949E">---------&gt; [star schema </text>
+    <rect x="164" y="25" width="38" height="9" rx="2" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.4;1" dur="1.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="206" y="34" fill="#8B949E">]</text>
+    <text x="0" y="54" fill="#E3A042">dax audit -&gt; 6 dashboards</text>
+  </g>
+
+  <text x="888" y="48" fill="#B4C0FF" font-family="'Segoe UI',sans-serif" font-size="18">&#8599;</text>
+  <line x1="12" y1="108" x2="908" y2="108" stroke="#1F2937" stroke-width="1"/>
+</svg>
